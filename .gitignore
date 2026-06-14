@@ -1,0 +1,56 @@
+# =========================
+# Node & NPM
+# =========================
+node_modules/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.pnpm-debug.log
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# =========================
+# Backend (Express / PM2)
+# =========================
+backend/data/
+backend/projects/
+*.db
+*.sqlite
+*.sqlite3
+*-wal
+*-shm
+logs/
+*.log
+
+# =========================
+# Frontend (Vite / React)
+# =========================
+frontend/dist/
+frontend/build/
+.eslintcache
+
+# =========================
+# OS / Editor / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# =========================
+# Optional: Coverage & Tests
+# =========================
+coverage/
+.nyc_output/
