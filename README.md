@@ -10,6 +10,7 @@
 [![SQLite](https://img.shields.io/badge/SQLite-3-003B57?style=flat-square&logo=sqlite)](https://sqlite.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind-4.x-38B2AC?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
 [![PM2](https://img.shields.io/badge/PM2-Advanced-2B037A?style=flat-square&logo=pm2)](https://pm2.keymetrics.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](https://opensource.org/licenses/MIT)
 
 [Features](#-features) • [Installation](#-installation) • [Screenshots](#-screenshots) • [Architecture](#-architecture) • [Security](#-security)
 
@@ -89,7 +90,7 @@ Ensure you have the following installed on your VPS/Server:
 
 ### 2. Clone the Repository
 ```bash
-git clone https://github.com/YourUsername/PteroMini.git
+git clone https://github.com/Haisyam/PteroMini.git
 cd PteroMini
 ```
 
@@ -135,7 +136,7 @@ PteroMini was built with cybersecurity best practices in mind:
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome! 
-Feel free to check [issues page](https://github.com/YourUsername/PteroMini/issues).
+Feel free to check [issues page](https://github.com/Haisyam/PteroMini/issues).
 
 1. Fork the Project
 2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
